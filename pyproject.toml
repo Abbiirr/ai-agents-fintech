@@ -1,0 +1,13 @@
+[project]
+name = "ai-agents-fintech"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.1",
+    "ollama>=0.5.3",
+    "pydantic>=2.11.7",
+    "sse-starlette>=3.0.2",
+    "uvicorn>=0.35.0",
+]
